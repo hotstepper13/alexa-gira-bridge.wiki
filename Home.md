@@ -17,7 +17,7 @@ Welcome to the alexa-gira-bridge wiki!
     cd /usr/local/
     
     #download software
-    wget https://github.com/hotstepper13/alexa-gira-bridge/releases/download/2.0.11/gira-bridge-generate-artifacts.tar.gz
+    wget https://github.com/hotstepper13/alexa-gira-bridge/releases/download/2.0.13/gira-bridge-generate-artifacts.tar.gz
     
     #extract archive
     tar xzvf gira-bride-generate-artifacts.tar.gz
@@ -26,7 +26,7 @@ Welcome to the alexa-gira-bridge wiki!
     rm -rf gira-bridge-generate-artifacts.tar.gz
     
     #create symlink
-    ln -s ./gira-bridge-2.0.11 ./gira-bridge-current
+    ln -s ./gira-bridge-2.0.13 ./gira-bridge-current
     
     #edit startscript See vi hints later or use any editor you want
     vi /usr/local/gira-bridge-current/bin/GiraBridge.sh
